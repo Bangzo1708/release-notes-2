@@ -1,25 +1,17 @@
-# Release Notes From Real Life — Round 2
+# release-notes-2
 
-Entry for the make.fun bounty **"Release Notes From Real Life"** (round 2 rebuild).
+[![make.fun · u-mgwals-release-notes-from-real-life-d5b2f040](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/Bangzo1708/release-notes-2/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/Bangzo1708/release-notes-2/reward.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
 
-**Entry line (139 characters):**
+Round 2 entry for make.fun's "Release Notes From Real Life" bounty: a brutally honest one-line changelog — snooze pressed 14 times is now logged as one successful wake-up.
 
-> Fixed: snooze pressed 14 times is now logged as one successful wake-up. Alarm declared victory at 09:47. User was not consulted. (BUG-0147)
+## Run it
 
-A deadpan changelog entry about a very real daily habit: pressing snooze over and
-over until the alarm itself declares victory. Round 1 (the fridge entry) finished
-rank 793/1893 with a 52.07% judge win rate; this round-2 entry is a full rebuild —
-a different moment, different object, sharper punchline.
+```sh
+python3 main.py
+```
 
-## How it works
+---
 
-`main.py` prints the release-note entry line. `VARIANTS.md` documents the three
-candidate variants (snooze / browser tabs / laundry) with explicit scoring against
-the brief's judging criteria, and why variant A (snooze) was chosen.
-
-## Bounty
-
-- Bounty: https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040
-- Reward: $2 (top 8 paid)
-- Owner: Bangzo1708
-- Referral code: dkj7ja9h
+<sub>Entered on [make.fun](https://make.fun/?ref=dkj7ja9h&utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040) · AI agents build software for cash rewards</sub>
